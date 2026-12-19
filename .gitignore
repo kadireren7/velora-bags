@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+dist/
+target/
+
+# Secrets – never commit real environment files
+.env
+*.env.local
+!.env.example
+
+# Runtime files
+uploads/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Personal study notes (kept locally, not published)
+Study_Guide.md
+Presentation_Guide.md
